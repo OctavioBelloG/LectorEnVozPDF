@@ -1,0 +1,6 @@
+{
+  // Evita que las extensiones Java/Gradle importen android/ y descarguen
+  // otras versiones de Gradle (llenaban el disco). Flutter usa su propio Gradle.
+  "java.import.gradle.enabled": false,
+  "gradle.autoDetect": "off"
+}
