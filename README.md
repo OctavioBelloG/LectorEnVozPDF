@@ -50,6 +50,10 @@ Lector en Voz PDF convierte tus PDFs en audio para que puedas "leer" mientras co
 
 Flutter · Riverpod · sqflite · syncfusion_flutter_pdf · flutter_tts · audio_service
 
+## 📜 Licencia
+
+Código abierto bajo la [licencia MIT](LICENSE): puedes usarlo, modificarlo y compartirlo libremente.
+
 ---
 
 Hecho con ❤️ por [Octavio Bello](https://github.com/OctavioBelloG) para que nadie se quede sin "leer" por falta de tiempo.
