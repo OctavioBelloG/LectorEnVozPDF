@@ -56,4 +56,4 @@ Código abierto bajo la [licencia MIT](LICENSE): puedes usarlo, modificarlo y co
 
 ---
 
-Hecho con por [Octavio Bello](https://github.com/OctavioBelloG) para que nadie se quede sin "leer" por falta de tiempo.
+Hecho por [Octavio Bello](https://github.com/OctavioBelloG) para que nadie se quede sin "leer" por falta de tiempo.
